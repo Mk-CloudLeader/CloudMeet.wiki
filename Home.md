@@ -1,4 +1,4 @@
-## Module 1: COMPUTE
+# Module 1: COMPUTE
 ### Background info: 
 * Before cloud services companies has their own data centers that has resources and physically components like servers
 * Now: we have cloud
@@ -137,7 +137,7 @@
 * Platform as a Service
 ???
  
-## Module 2: STORAGE
+# Module 2: STORAGE
 ### Overview
 * Storage Options
 * Type of Storage: Block, File, Object
@@ -186,7 +186,7 @@
 * simple and fully managed elastic NFS file system
 * automatically and instantly scales file system storage capacity up or down as user add or remove files without disrupting your application.
 
-## Module 3: DATABASE
+# Module 3: DATABASE
 ### What is a database?
    *  Structured collection of data
    *  A centralized repository that allows multiple users and application to access data
@@ -297,7 +297,7 @@ important to understand because most cloud providers have this feature
 * fully managed service for running relational databases on AWS
 * supports six different database engine including: MySQL, PostgreSQL, and MariaDB (all open source)
      
-## Module 4: MONITORING
+# Module 4: MONITORING
 
 ### What is monitoring
 * this is a process of observing, measuring, and gathering information about various components of a system
@@ -328,7 +328,7 @@ important to understand because most cloud providers have this feature
    * 
 * complete the migration and clean up the resources
    * 
-## Module 5: NETWORKING
+# Module 5: NETWORKING
 # VPC
 ### What is networking? 
 * Connecting computing devices with each other for communication
